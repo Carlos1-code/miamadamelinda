@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Para Melinda — Te amo</title>
+  <style>
+    :root{
+      --blue:#bfe9ff;
+      --deep-blue:#7fb7d9;
+      --sun:#ffd166;
+      --accent:#ff6b6b;
+      --card:#ffffffcc;
+      font-family: 'Trebuchet MS', Arial, sans-serif;
+    }
+    html,body{height:100%;margin:0}
+    body{
+      background:
+        radial-gradient(circle at 10% 10%, rgba(255,209,102,0.18) 0 8%, transparent 8%),
+        repeating-linear-gradient(45deg, var(--blue) 0 40px, transparent 40px 80px),
+        linear-gradient(180deg, #fefefe 0%, #e8f7ff 100%);
+      display:flex;align-items:center;justify-content:center;padding:30px;
+    }
+    .scene{width:100%;max-width:920px;border-radius:18px;padding:28px;box-shadow:0 10px 30px rgba(19,38,63,0.12);background:linear-gradient(180deg,var(--card),#ffffffee)}
+
+    .grid{display:grid;grid-template-columns:1fr 420px;gap:20px;align-items:center}
+    @media (max-width:880px){.grid{grid-template-columns:1fr;}}
+
+    .message{
+      padding:22px;border-radius:12px;background:transparent;
+    }
+    h1{margin:0 0 10px 0;font-size:34px;color:#1d3557}
+    p.lead{font-size:18px;line-height:1.6;color:#2b3b4a}
+
+    .card-right{position:relative;padding:18px;border-radius:12px;background:linear-gradient(180deg,var(--sun),#fff);display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
+    .sm-heart{font-size:24px;margin-top:6px}
+
+    .foto{
+      width:100%;
+      border-radius:16px;
+      margin-bottom:14px;
+      box-shadow:0 6px 20px rgba(0,0,0,0.15);
+      object-fit:cover;
+    }
+
+    .btns{margin-top:14px;display:flex;gap:10px}
+    .btn{padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+    .play{background:#1d7aef;color:white}
+    .download{background:transparent;border:2px solid #1d7aef;color:#1d7aef}
+
+    /* floating hearts */
+    .hearts{position:absolute;left:0;right:0;top:0;bottom:0;pointer-events:none}
+    .heart{position:absolute;width:28px;height:28px;opacity:0;transform:translateY(0) scale(0.8);}
+    .heart svg{width:100%;height:100%}
+    @keyframes floatUp{0%{transform:translateY(40px) scale(0.6);opacity:0}10%{opacity:1}100%{transform:translateY(-220px) scale(1.05);opacity:0}}
+    .heart.h1{left:18%;animation:floatUp 6s linear infinite 0s}
+    .heart.h2{left:38%;animation:floatUp 5.5s linear infinite 1.2s}
+    .heart.h3{left:62%;animation:floatUp 7s linear infinite .2s}
+    .heart.h4{left:80%;animation:floatUp 6.5s linear infinite .6s}
+
+    .tree{width:320px;height:260px}
+    .credits{font-size:12px;color:#416788;margin-top:8px}
+
+    footer{margin-top:18px;font-size:13px;color:#4a5b6a}
+  </style>
+</head>
+<body>
+  <div class="scene" role="main">
+    <div class="grid">
+      <div class="message">
+        <h1>Melinda, esto es para ti</h1>
+        <p class="lead">Melinda… no sé si alguna vez te lo dije así, pero <strong>te amo</strong>. No como algo pasajero, sino con una intensidad que nunca antes había sentido. Nunca fui bueno demostrando afecto, me costaba abrirme, pero contigo todo cambió.</p>
+
+        <p class="lead">Contigo entendí lo que es querer de verdad: preocuparme por ti, cuidarte sin pedir nada a cambio y despertar cada día con la idea de verte sonreír. Por ti intento ser más tierno, más atento y más humano. Mi corazón encontró su lugar en ti.</p>
+
+        <p class="lead">Si me dejas, prometo cuidar tu sonrisa, acompañarte en los días difíciles y celebrar contigo cada detalle bonito de la vida.</p>
+
+        <footer>Con todo mi cariño, <br><strong>— Jose Carlos</strong></footer>
+      </div>
+
+      <div class="card-right" aria-hidden="false">
+        <!-- Foto de Melinda -->
+        <img src="melinda.jpg" alt="Melinda" class="foto" />
+
+        <!-- simple decorative tree svg inspired by 'treelove' -->
+        <svg class="tree" viewBox="0 0 320 260" xmlns="http://www.w3.org/2000/svg" aria-label="árbol de amor">
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1">
+              <stop offset="0%" stop-color="#ffb3a7" />
+              <stop offset="100%" stop-color="#ff6b6b" />
+            </linearGradient>
+          </defs>
+          <g transform="translate(20,10)">
+            <rect x="0" y="200" width="40" height="60" rx="6" fill="#7a4f35" />
+            <g transform="translate(60,120)">
+              <path d="M0 80 C-40 60 -60 10 -20 -20 C20 -50 80 -40 110 -10 C140 20 120 60 80 80 C50 95 30 95 0 80" fill="url(#g1)" opacity="0.95"/>
+              <g transform="translate(20,-10)">
+                <path d="M8 0 C8 -7 0 -9 0 -9 C0 -9 -8 -7 -8 0 C-8 8 0 14 8 20 C16 14 24 8 24 0 C24 -7 16 -9 16 -9 C16 -9 8 -7 8 0 Z" fill="#ff4d6d" transform="scale(0.9)"/>
+              </g>
+              <g transform="translate(90,0)">
+                <path d="M8 0 C8 -7 0 -9 0 -9 C0 -9 -8 -7 -8 0 C-8 8 0 14 8 20 C16 14 24 8 24 0 C24 -7 16 -9 16 -9 C16 -9 8 -7 8 0 Z" fill="#ff9b85" transform="scale(0.8)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+
+        <div class="sm-heart">❤️  <div class="credits">Tu sonrisa es mi sol</div></div>
+
+        <div class="btns">
+          <audio id="song" src="de-mi.mp3" preload="none"></audio>
+          <button class="btn play" onclick="togglePlay()">▶️ Reproducir canción</button>
+          <a class="btn download" href="Carta_para_Melinda.html" download="Carta_para_Melinda.html">⬇️ Descargar</a>
+        </div>
+
+        <div class="hearts" aria-hidden="true">
+          <div class="heart h1"> <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 21s-7.5-4.8-9.6-7.1C-0.6 9.8 3 4 8.4 6.2 10.6 7.2 12 9 12 9s1.4-1.8 3.6-2.8C21 4 24.6 9.8 21.6 13.9 19.5 16.2 12 21 12 21z" fill="#ff6b6b"/></svg></div>
+          <div class="heart h2"> <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 21s-7.5-4.8-9.6-7.1C-0.6 9.8 3 4 8.4 6.2 10.6 7.2 12 9 12 9s1.4-1.8 3.6-2.8C21 4 24.6 9.8 21.6 13.9 19.5 16.2 12 21 12 21z" fill="#ff9b85"/></svg></div>
+          <div class="heart h3"> <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 21s-7.5-4.8-9.6-7.1C-0.6 9.8 3 4 8.4 6.2 10.6 7.2 12 9 12 9s1.4-1.8 3.6-2.8C21 4 24.6 9.8 21.6 13.9 19.5 16.2 12 21 12 21z" fill="#ffd166"/></svg></div>
+          <div class="heart h4"> <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 21s-7.5-4.8-9.6-7.1C-0.6 9.8 3 4 8.4 6.2 10.6 7.2 12 9 12 9s1.4-1.8 3.6-2.8C21 4 24.6 9.8 21.6 13.9 19.5 16.2 12 21 12 21z" fill="#ff6b6b"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const song = document.getElementById('song');
+    function togglePlay(){
+      if(!song) return;
+      if(song.paused){ song.play(); } else { song.pause(); }
+    }
+  </script>
+</body>
+</html>
